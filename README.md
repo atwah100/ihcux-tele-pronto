@@ -66,11 +66,5 @@ Para evitar problemas durante a consulta:
 
 ---
 
-# Estrutura do Projeto
-
-/prototipo
-
-* prototipo.png
-* prototipo.pdf
 
 README.md
